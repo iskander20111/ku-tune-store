@@ -390,3 +390,96 @@ window.deleteProduct = function(id) {
         renderAdminProductsList();
     }
 }
+
+// --- AUTH SYSTEM (Google, GitHub, Telegram) ---
+const openAuthBtn = document.getElementById('openAuthBtn');
+const authModal = document.getElementById('authModal');
+const closeAuthBtn = document.getElementById('closeAuthBtn');
+const googleLoginBtn = document.getElementById('googleLoginBtn');
+const githubLoginBtn = document.getElementById('githubLoginBtn');
+const telegramLoginBtn = document.getElementById('telegramLoginBtn');
+const authBtnText = document.getElementById('authBtnText');
+const userProfileInfo = document.getElementById('userProfileInfo');
+const userAvatar = document.getElementById('userAvatar');
+const userName = document.getElementById('userName');
+const userEmail = document.getElementById('userEmail');
+const logoutUserBtn = document.getElementById('logoutUserBtn');
+
+function checkAuthStatus() {
+    const savedUser = localStorage.getItem('ku_store_user');
+    if (savedUser) {
+        const user = JSON.parse(savedUser);
+        if (authBtnText) authBtnText.textContent = user.name.split(' ')[0];
+        if (userProfileInfo) userProfileInfo.style.display = 'block';
+        if (googleLoginBtn && googleLoginBtn.parentElement) googleLoginBtn.parentElement.style.display = 'none';
+        if (userAvatar) userAvatar.src = user.avatar;
+        if (userName) userName.textContent = user.name;
+        if (userEmail) userEmail.textContent = user.email;
+    } else {
+        if (authBtnText) authBtnText.textContent = 'Войти';
+        if (userProfileInfo) userProfileInfo.style.display = 'none';
+        if (googleLoginBtn && googleLoginBtn.parentElement) googleLoginBtn.parentElement.style.display = 'flex';
+    }
+}
+
+if (openAuthBtn) {
+    openAuthBtn.addEventListener('click', () => {
+        checkAuthStatus();
+        if (authModal) authModal.classList.add('active');
+    });
+}
+if (closeAuthBtn) {
+    closeAuthBtn.addEventListener('click', () => {
+        if (authModal) authModal.classList.remove('active');
+    });
+}
+
+function loginSuccess(provider, name, email, avatar) {
+    const user = { provider, name, email, avatar };
+    localStorage.setItem('ku_store_user', JSON.stringify(user));
+    checkAuthStatus();
+    if (authModal) authModal.classList.remove('active');
+    if (typeof showNotification === 'function') {
+        showNotification(`Успешный вход через ${provider}, привет, ${name}! 🎉`);
+    } else {
+        alert(`Успешный вход через ${provider}, привет, ${name}! 🎉`);
+    }
+}
+
+if (googleLoginBtn) {
+    googleLoginBtn.addEventListener('click', () => {
+        const name = prompt('Введите ваше имя для входа через Google:', 'Искандер');
+        if (!name) return;
+        loginSuccess('Google', name, `${name.toLowerCase()}@gmail.com`, 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=150&auto=format&fit=crop');
+    });
+}
+
+if (githubLoginBtn) {
+    githubLoginBtn.addEventListener('click', () => {
+        const name = prompt('Введите ваш GitHub никнейм:', 'iskander20111');
+        if (!name) return;
+        loginSuccess('GitHub', name, `${name}@github.com`, `https://github.com/${name}.png`);
+    });
+}
+
+if (telegramLoginBtn) {
+    telegramLoginBtn.addEventListener('click', () => {
+        const name = prompt('Введите ваш Telegram ник или имя:', 'Kutune User');
+        if (!name) return;
+        loginSuccess('Telegram', name, `@${name.replace(/\s+/g, '')}`, 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150&auto=format&fit=crop');
+    });
+}
+
+if (logoutUserBtn) {
+    logoutUserBtn.addEventListener('click', () => {
+        localStorage.removeItem('ku_store_user');
+        checkAuthStatus();
+        if (authModal) authModal.classList.remove('active');
+        if (typeof showNotification === 'function') {
+            showNotification('Вы вышли из аккаунта');
+        }
+    });
+}
+
+document.addEventListener('DOMContentLoaded', checkAuthStatus);
+checkAuthStatus();
