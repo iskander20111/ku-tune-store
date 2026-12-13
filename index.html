@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KU TUNE STORE — Тюнинг & Ремонт Электротранспорта</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Liquid Background Elements -->
+    <div class="liquid-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-ku">KU</span>
+                <span class="logo-tune">TUNE<span class="logo-dot">.</span>STORE</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#hero">Главная</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#services">Услуги</a>
+                <a href="#calculator">Калькулятор</a>
+                <a href="#portfolio">Проекты</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn-glass cart-btn" id="openCartBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="btn-primary" id="openModalBtn">Записаться на сервисы</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content glass-card lg-card">
+                    <div class="badge-tag"><span class="pulse-dot"></span> Next-Gen E-Mobility Tuning</div>
+                    <h1>ПРОКАЧАЙ СВОЙ <br><span class="gradient-text">ЭЛЕКТРОТРАНСПОРТ</span></h1>
+                    <p class="hero-desc">Кастомный тюнинг, увеличение мощности до +300%, гидроизоляция IP68, сборка высокотоковых Li-ion / LiFePO4 аккумуляторов и проф-ремонт любой сложности.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">1200+</span>
+                            <span class="stat-label">Прокачанных байков</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">120+ км/ч</span>
+                            <span class="stat-label">Макс. разгон проектов</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">IP68</span>
+                            <span class="stat-label">Полная защита от воды</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-btns">
+                        <a href="#catalog" class="btn-primary btn-glow">Открыть Каталог TUNE</a>
+                        <a href="#calculator" class="btn-glass">Расчитать стоимость</a>
+                    </div>
+                </div>
+
+                <div class="hero-preview glass-card">
+                    <div class="preview-badge">KU Custom Build #089</div>
+                    <div class="scooter-glow"></div>
+                    <div class="spec-grid">
+                        <div class="spec-card glass-card">
+                            <span class="spec-title">Контроллер</span>
+                            <span class="spec-val">VESC 75300 (84V 300A)</span>
+                        </div>
+                        <div class="spec-card glass-card">
+                            <span class="spec-title">Батарея</span>
+                            <span class="spec-val">72V 45Ah Molicel P42A</span>
+                        </div>
+                        <div class="spec-card glass-card">
+                            <span class="spec-title">Подвеска</span>
+                            <span class="spec-val">EXA A5 Масло/Воздух</span>
+                        </div>
+                        <div class="spec-card glass-card">
+                            <span class="spec-title">Тормоза</span>
+                            <span class="spec-val">Nutt 4-поршневая Гидравлика</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="section-header">
+                <h2>НАШИ <span class="gradient-text">УСЛУГИ</span></h2>
+                <p>От планового ТО и устранения люфтов до глубокого кастома электросамокатов, моноколес и сурронов.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card glass-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Чип-тюнинг & VESC</h3>
+                    <p>Прошивка штатных контроллеров, снятие ограничений скорости, установка программируемых VESC / Kelly / Nucular контроллеров.</p>
+                    <span class="service-price">от 3 500 ₽</span>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">🔋</div>
+                    <h3>Сборка & Ремонт АКБ</h3>
+                    <p>Изготовление кастомных высокотоковых батарей любой емкости на элементах Samsung / LG / Molicel с правильной точечной сваркой и BMS с Bluetooth.</p>
+                    <span class="service-price">от 8 000 ₽</span>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">🌧️</div>
+                    <h3>Аквазащита IP68</h3>
+                    <p>Полная герметизация мотор-колес, деки, бортового компьютера и проводки спец-компаундами и термозащитой.</p>
+                    <span class="service-price">от 4 500 ₽</span>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">🛑</div>
+                    <h3>Подвеска & Тормоза</h3>
+                    <p>Установка гидравлических тормозов (NUTT, MAGURA), замена амортизаторов, усиление рулевых стоек и ликвидация люфтов.</p>
+                    <span class="service-price">от 2 000 ₽</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catalog Section -->
+        <section id="catalog" class="section">
+            <div class="section-header">
+                <h2>КАТАЛОГ <span class="gradient-text">ТЮНИНГ-КОМПЛЕКТУЮЩИХ</span></h2>
+                <p>Компоненты проверенные в экстремальных условиях гонок и городском дальнобое.</p>
+            </div>
+
+            <div class="catalog-filters">
+                <button class="filter-btn active" data-filter="all">Все товары</button>
+                <button class="filter-btn" data-filter="controllers">Контроллеры</button>
+                <button class="filter-btn" data-filter="batteries">Батареи & BMS</button>
+                <button class="filter-btn" data-filter="brakes">Тормозные системы</button>
+                <button class="filter-btn" data-filter="lights">Свет & Стайлинг</button>
+            </div>
+
+            <div class="catalog-grid" id="catalogGrid">
+                <!-- Dynamic Items Inserted via JS -->
+            </div>
+        </section>
+
+        <!-- Interactive Calculator Section -->
+        <section id="calculator" class="section">
+            <div class="calculator-container glass-card lg-card">
+                <div class="calc-header">
+                    <h2>ОНЛАЙН <span class="gradient-text">КАЛЬКУЛЯТОР ТЮНИНГА</span></h2>
+                    <p>Рассчитайте стоимость кастомизации и ремонта за 30 секунд</p>
+                </div>
+
+                <div class="calc-body">
+                    <div class="calc-group">
+                        <label>1. Выберите категорию вашего транспорта:</label>
+                        <select id="vehicleType" class="glass-select">
+                            <option value="scooter_light">Легкий электросамокат (Xiaomi, Ninebot ES/MAX)</option>
+                            <option value="scooter_mid" selected>Средний мощный (Kugoo Kirin G2/M4, Zero 10X)</option>
+                            <option value="scooter_heavy">Супербайк (Dualtron, Nami, Kugoo GX, Ultron)</option>
+                            <option value="ebike">Электровелосипед / Sur-Ron / Talaria</option>
+                        </select>
+                    </div>
+
+                    <div class="calc-group">
+                        <label>2. Выберите необходимые работы и тюнинг:</label>
+                        <div class="checkbox-grid">
+                            <label class="glass-checkbox">
+                                <input type="checkbox" class="calc-item" data-price="4500" value="Полная гидроизоляция IP68">
+                                <span class="checkmark"></span>
+                                <span class="cb-text">Гидроизоляция IP68 <span class="cb-price">+4 500 ₽</span></span>
+                            </label>
+
+                            <label class="glass-checkbox">
+                                <input type="checkbox" class="calc-item" data-price="6000" value="Замена механических тормозов на гидравлику NUTT">
+                                <span class="checkmark"></span>
+                                <span class="cb-text">Гидравлические тормоза NUTT <span class="cb-price">+6 000 ₽</span></span>
+                            </label>
+
+                            <label class="glass-checkbox">
+                                <input type="checkbox" class="calc-item" data-price="3500" value="Сезонное ТО и протяжка всей конструкции">
+                                <span class="checkmark"></span>
+                                <span class="cb-text">Полное ТО & Устранение люфтов <span class="cb-price">+3 500 ₽</span></span>
+                            </label>
+
+                            <label class="glass-checkbox">
+                                <input type="checkbox" class="calc-item" data-price="12000" value="Установка VESC контроллера + настройка">
+                                <span class="checkmark"></span>
+                                <span class="cb-text">Установка VESC (Чип-Тюнинг) <span class="cb-price">+12 000 ₽</span></span>
+                            </label>
+
+                            <label class="glass-checkbox">
+                                <input type="checkbox" class="calc-item" data-price="25000" value="Доп. внешняя батарея +30Ah">
+                                <span class="checkmark"></span>
+                                <span class="cb-text">Установка Доп. Батареи (+30Ah) <span class="cb-price">+25 000 ₽</span></span>
+                            </label>
+
+                            <label class="glass-checkbox">
+                                <input type="checkbox" class="calc-item" data-price="4000" value="Установка арктического / линзованного фары Arctic V3">
+                                <span class="checkmark"></span>
+                                <span class="cb-text">Мощный линзованный свет Arctic <span class="cb-price">+4 000 ₽</span></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="calc-result glass-card">
+                        <div class="result-info">
+                            <span>Примерная стоимость проекта:</span>
+                            <span class="total-price" id="calcTotal">0 ₽</span>
+                        </div>
+                        <button class="btn-primary" id="calcOrderBtn">Заказать по этой сметe</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Showcase -->
+        <section id="portfolio" class="section">
+            <div class="section-header">
+                <h2>ГОТОВЫЕ <span class="gradient-text">ПРОЕКТЫ</span></h2>
+                <p>Примеры кастомизации из мастерской KU TUNE STORE</p>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-card glass-card">
+                    <div class="port-img port-1"></div>
+                    <div class="port-info">
+                        <h3>Kugoo Kirin G3 Pro "BEAST"</h3>
+                        <p class="port-desc">Установлены контроллеры VESC 75100, батка 72V 35Ah Molicel, тормоза Magura MT5e, макс. скорость 98 км/ч.</p>
+                        <span class="port-tag">Тюнинг мощности</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-card glass-card">
+                    <div class="port-img port-2"></div>
+                    <div class="port-info">
+                        <h3>Dualtron Thunder 2 "HYDRO"</h3>
+                        <p class="port-desc">Полная подводная аквазащита IP68, переработка рулевой хомутом KU Heavy, замена подвески на масляно-воздушные аморты EXA.</p>
+                        <span class="port-tag">Гидроизоляция & Подвеска</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-card glass-card">
+                    <div class="port-img port-3"></div>
+                    <div class="port-info">
+                        <h3>Sur-Ron Light Bee "STEALTH"</h3>
+                        <p class="port-desc">Контроллер Nucular 24F + батарея 72V 60Ah. Пиковая мощность 18 кВт, запас хода до 140 км.</p>
+                        <span class="port-tag">Hyper Custom</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacts Section -->
+        <section id="contacts" class="section">
+            <div class="contacts-card glass-card lg-card">
+                <div class="contacts-left">
+                    <h2>СВЯЖИТЕСЬ С НАМИ</h2>
+                    <p>Приезжайте в нашу мастерскую или проконсультируйтесь в Telegram/WhatsApp.</p>
+                    
+                    <div class="contact-details">
+                        <div class="c-item">
+                            <span class="c-icon">📍</span>
+                            <div>
+                                <strong>Адрес мастерской:</strong>
+                                <p>г. Москва, ул. Тюнинговая, д. 12, стр. 3 (м. Электрозаводская)</p>
+                            </div>
+                        </div>
+                        <div class="c-item">
+                            <span class="c-icon">📞</span>
+                            <div>
+                                <strong>Телефон / WhatsApp:</strong>
+                                <p>+7 (999) 777-22-33</p>
+                            </div>
+                        </div>
+                        <div class="c-item">
+                            <span class="c-icon">✈️</span>
+                            <div>
+                                <strong>Telegram Канал & Чат:</strong>
+                                <p>@kutunestore_official</p>
+                            </div>
+                        </div>
+                        <div class="c-item">
+                            <span class="c-icon">🕒</span>
+                            <div>
+                                <strong>Время работы:</strong>
+                                <p>Ежедневно c 10:00 до 21:00 без выходных</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contacts-right glass-card">
+                    <h3>Записаться на бесплатную диагностику</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="contactName" placeholder="Ваше имя" required class="glass-input">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="contactPhone" placeholder="Номер телефона" required class="glass-input">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="contactModel" placeholder="Модель вашего транспорта (например Kugoo M4)" required class="glass-input">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactComment" placeholder="Что нужно сделать или какие проблемы?" rows="3" class="glass-input"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-glow btn-block">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <span class="logo-ku">KU</span> TUNE STORE
+            </div>
+            <p>© 2026 KU TUNE STORE. Все права защищены. Liquid Glass E-Mobility Tuning Studio.</p>
+            <span id="openAdminTrigger" style="cursor: pointer; opacity: 0.3; transition: opacity 0.3s; margin-left: 10px;" title="Панель администратора">👑</span><div class="status-indicator">
+                <span class="status-dot"></span> Сервер работает локально (Offline Batch Mode)
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="modal-overlay" id="cartModal">
+        <div class="modal-card glass-card">
+            <div class="modal-header">
+                <h3>КОРЗИНА ТОВАРОВ & УСЛУГ</h3>
+                <button class="close-modal" id="closeCartBtn">&times;</button>
+            </div>
+            <div class="modal-body" id="cartItemsContainer">
+                <!-- Cart items list -->
+            </div>
+            <div class="modal-footer">
+                <div class="cart-total-bar">
+                    <span>Итого к оплате:</span>
+                    <span class="cart-total-price" id="cartTotalPrice">0 ₽</span>
+                </div>
+                <button class="btn-primary btn-glow btn-block" id="checkoutBtn">Оформить заказ в Telegram / WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="serviceModal">
+        <div class="modal-card glass-card">
+            <div class="modal-header">
+                <h3>ЗАПИСЬ НА СЕРВИС / ТЮНИНГ</h3>
+                <button class="close-modal" id="closeServiceBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="modalServiceForm">
+                    <div class="form-group">
+                        <label>Ваше Имя</label>
+                        <input type="text" required class="glass-input" placeholder="Иван">
+                    </div>
+                    <div class="form-group">
+                        <label>Телефон / Telegram</label>
+                        <input type="text" required class="glass-input" placeholder="+7 (999) 000-00-00">
+                    </div>
+                    <div class="form-group">
+                        <label>Услуга / Проект</label>
+                        <select class="glass-select">
+                            <option>Полный кастомный тюнинг</option>
+                            <option>Гидроизоляция IP68</option>
+                            <option>Сборка батареи</option>
+                            <option>Ремонт и Диагностика</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary btn-glow btn-block">Забронировать время</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- Admin Panel Modal -->
+    <div class="modal-overlay" id="adminModal">
+        <div class="modal-card glass-card" style="max-width: 600px;">
+            <div class="modal-header">
+                <h3>👑 ПАНЕЛЬ АДМИНИСТРАТОРА</h3>
+                <button class="close-modal" id="closeAdminBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="adminAuthSection">
+                    <p style="color: var(--text-dim); margin-bottom: 15px;">Введите секретный пароль администратора для управления товарами:</p>
+                    <div class="form-group">
+                        <input type="password" id="adminPasswordInput" placeholder="Секретный пароль" class="glass-input">
+                    </div>
+                    <button class="btn-primary btn-glow btn-block" id="adminLoginBtn">Войти как Админ</button>
+                </div>
+                
+                <div id="adminPanelSection" style="display: none;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <span style="color: #38ef7d; font-weight: 700;">✅ Режим администратора активен</span>
+                        <button class="btn-glass" id="adminLogoutBtn" style="font-size: 0.8rem; padding: 6px 12px;">Выйти</button>
+                    </div>
+
+                    <h4 style="margin-bottom: 12px; font-family: var(--font-heading);">➕ Добавить новый товар / услугу</h4>
+                    <form id="addProductForm">
+                        <div class="form-group">
+                            <input type="text" id="newProdName" placeholder="Название (например: Контроллер VESC)" required class="glass-input">
+                        </div>
+                        <div class="form-group">
+                            <select id="newProdCategory" class="glass-select" required>
+                                <option value="controllers">Контроллеры</option>
+                                <option value="batteries">Батареи</option>
+                                <option value="brakes">Тормоза / Подвеска</option>
+                                <option value="lights">Свет</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" id="newProdPrice" placeholder="Цена в рублях (например: 25000)" required class="glass-input">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="newProdBadge" placeholder="Бейдж (например: Top Power)" required class="glass-input">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="newProdImage" placeholder="Ссылка на фото (URL)" value="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=600&auto=format&fit=crop" required class="glass-input">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="newProdDesc" placeholder="Описание товара..." rows="2" required class="glass-input"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-glow btn-block">Опубликовать товар</button>
+                    </form>
+
+                    <h4 style="margin: 25px 0 12px; font-family: var(--font-heading);">🗑️ Существующие товары (удаление)</h4>
+                    <div id="adminProductsList" style="max-height: 200px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px;">
+                        <!-- populated via js -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

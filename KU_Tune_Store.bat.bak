@@ -1,0 +1,9 @@
+@echo off
+chcp 65001 >nul
+cd /d "%~dp0"
+echo [*] Запуск KU TUNE STORE...
+start /b python server.py
+timeout /t 2 >nul
+echo [*] Подключаем туннель Pinggy (нажми Yes / Да при первом вопросе SSH)...
+ssh -o StrictHostKeyChecking=accept-new -R 0:localhost:9876 a.pinggy.io
+pause
