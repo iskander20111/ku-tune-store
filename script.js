@@ -2,8 +2,8 @@
 // KU TUNE STORE — FRONTEND INTERACTION LOGIC & CART & CALCULATOR
 // ==========================================================================
 
-// Catalog Database
-const catalogProducts = [
+// Catalog Database (with localStorage support)
+let catalogProducts = JSON.parse(localStorage.getItem('kutune_products')) || [
     {
         id: 'p1',
         name: 'Контроллер VESC 75300 84V 300A',
